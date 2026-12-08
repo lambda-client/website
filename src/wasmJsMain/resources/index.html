@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lambda Client - Minecraft automation, open source</title>
+
+    <meta name="description" content="The open-source Fabric utility mod for Minecraft. Autonomous building, a modern GUI and performance that holds up on 2b2t.">
+    <meta name="theme-color" content="#DE3565">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lambda Client">
+    <meta property="og:description" content="The open-source Fabric utility mod. Autonomous building, 1000+ settings and a modern GUI.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20color.svg">
+    <meta property="og:url" content="https://lambda-client.org">
+    <meta property="og:site_name" content="Lambda Client">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lambda Client">
+    <meta name="twitter:description" content="The open-source Fabric utility mod. Autonomous building, 1000+ settings and a modern GUI.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20color.svg">
+
+    <link rel="icon" type="image/svg+xml" href="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20color.svg">
+    <link rel="preload" as="font" type="font/ttf" href="composeResources/com.lambda.web.res/font/minecraft.ttf" crossorigin>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="client.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+<a class="skip" href="#features">Skip to content</a>
+
+<header class="bar">
+    <div class="bar-inner">
+        <a href="#top" class="brand">
+            <img src="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20color.svg" alt="" width="22" height="22">
+            <span>Lambda</span>
+        </a>
+
+        <button id="menu-btn" class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 3h12v2H2zm0 4h12v2H2zm0 4h12v2H2z" fill="currentColor"/></svg>
+        </button>
+
+        <nav id="menu" class="menu" aria-label="Sections">
+            <a href="#features">Features</a>
+            <a href="#versions">Download</a>
+            <a href="#install">Install</a>
+            <a href="https://discord.gg/3y3ah5BtjB">Support (Discord)</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+    <section id="top" class="hero">
+        <div class="hero-copy">
+            <h1>
+                <img src="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20text.svg" alt="Lambda Client" width="420" height="96">
+            </h1>
+
+            <p class="lede">An open-source Fabric utility client built for automation</p>
+
+            <div class="actions">
+                <a href="https://github.com/lambda-client/lambda-loader" class="dynamic-loader-dl btn btn-primary">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 16v4h16v-4M12 4v11m-5-5 5 5 5-5"/></svg>
+                    Download Lambda Loader
+                    <span class="chip"><span class="dynamic-mc-ver">...</span></span>
+                </a>
+                <a href="https://github.com/lambda-client/lambda" class="btn">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                    GitHub
+                </a>
+                <a href="https://discord.gg/3y3ah5BtjB" class="btn">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.772-.6083 1.1588a18.2915 18.2915 0 00-7.6511 0 13.7825 13.7825 0 00-.6146-1.1588.077.077 0 00-.0785-.0371 19.7738 19.7738 0 00-4.8852 1.5151.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561 19.968 19.968 0 005.9937 3.0337.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057 13.2553 13.2553 0 01-1.879-.8914.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286 20.005 20.005 0 005.9947-3.0338.077.077 0 00.0322-.0543c.49-5.177-1.3234-9.0207-3.5429-13.6827a.063.063 0 00-.032-.0277zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.419-2.1568 2.419zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.419-2.1568 2.419z"/></svg>
+                    Discord
+                </a>
+            </div>
+
+            <p class="fine">
+                Download links to our loader which auto-updates. If you want a specific build of lambda or our loader,
+                head to our <a href="https://maven.lambda-client.org">maven</a> or look further below.
+            </p>
+        </div>
+
+        <figure class="screen reveal">
+            <div class="screen-frame">
+                <div id="clickgui-static" class="gui-static">
+                    <canvas class="gui-sky" width="1040" height="585" aria-hidden="true"></canvas>
+                    <div id="gui-windows" class="gui-windows"></div>
+                    <div class="gui-bar" aria-hidden="true">
+                        <span><img src="composeResources/com.lambda.web.res/drawable/lambda.png" alt="">Lambda</span>
+                        <span>Modules</span><span>Automation</span><span>Minecraft</span><span>Help</span>
+                        <span class="gui-search">Search modules</span>
+                    </div>
+                    <span class="gui-button" aria-hidden="true">HUD Editor</span>
+                </div>
+                <div id="clickgui" class="gui-live"></div>
+            </div>
+            <figcaption>
+                This is the client's Click GUI, drawn the same way it would be drawn in-game, with some limitations
+                like not being able to open settings. The default in-game bind is <strong>Y</strong>, and <strong>;</strong> is the command prefix.
+            </figcaption>
+        </figure>
+    </section>
+
+    <section id="features" class="section">
+        <header class="section-head reveal">
+            <h2>What makes Lambda stand out?</h2>
+        </header>
+
+        <div class="prose">
+            <article class="reveal">
+                <h3>Managers</h3>
+                <p>
+                    Most clients handle actions like breaking and placing individually per module, or through shared utilities.
+                    Lambda separates itself by using managers for as much as we can. These managers allow us to never worry about
+                    if modules are attempting actions at the same time, as one will always have requested the managers first,
+                    gaining priority. Alongside the collision protection, the managers allow us to implement exploits and features
+                    in one place, allowing any module to make use of the same addition immediately with no extra work.
+                </p>
+                <p>
+                    PacketMine's speed and double break can be used in the exact same way from any other module in the client that
+                    breaks blocks! Air place, although a module, is also just a wrapper for the interact manager, allowing air
+                    place to be used by anything else that places blocks too!
+                </p>
+            </article>
+
+            <article class="reveal">
+                <h3>Task Flow</h3>
+                <p>
+                    Lots of clients will make use of state-machine style systems for ordering their actions, Lambda uses a new
+                    task flow system. Task flow is essentially a sequencing system that coordinates and groups logic for features.
+                </p>
+                <p>
+                    Imagine HighwayTools running: So far, it's running a build task which simulates and performs actions to
+                    construct the highway around the player. Eventually, it could run out of obsidian, and at this point it will
+                    launch a second task to pull a shulker from your inventory, open it, take the obsidian or ender chests out,
+                    and move on with the building or break the ender chests for their obsidian. These actions get split up into
+                    many sub-tasks that the system sequences so developers don't have to worry about keeping track of state.
+                </p>
+                <p>
+                    Eventually, we would love to bring task flow to users and create a node system where people can build their
+                    own sequences and share them with others. For now, the system stays in the code until that day comes.
+                </p>
+            </article>
+
+
+            <article class="reveal">
+                <h3>Modules For Examples</h3>
+                <p>
+                    Printer, HighwayTools and PacketMine are good modules to check out if you want to see how Lambda handles
+                    actions like breaking, placing, and the task system at work. Consider enabling the TaskFlow hud element
+                    to see exactly what tasks are running at all times.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="versions" class="section">
+        <header class="section-head reveal">
+            <h2>Download</h2>
+        </header>
+
+        <div class="panel reveal">
+            <header class="panel-head">
+                <h3>Lambda Loader</h3>
+                <span class="win-note">recommended</span>
+            </header>
+            <div class="panel-body">
+                <p>
+                    A mod that checks for updates on every launch and always fetches the latest version of Lambda.
+                    No more manually updating!
+                </p>
+
+                <ul class="ticks">
+                    <li>
+                        <h4>Matches your Minecraft</h4>
+                        <p>Picks the build for whatever version you launch. No version guessing.</p>
+                    </li>
+                    <li>
+                        <h4>Updates itself too</h4>
+                        <p>The loader keeps both the client and itself up to date.</p>
+                    </li>
+                </ul>
+
+                <div class="loader-get">
+                    <a class="dynamic-loader-dl btn btn-primary" href="https://github.com/lambda-client/lambda-loader">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 16v4h16v-4M12 4v11m-5-5 5 5 5-5"/></svg>
+                        Download Lambda Loader
+                    </a>
+                    <p class="quiet">
+                        <span id="loader-ver" class="mono">&nbsp;</span><br>
+                        Tracks development builds out of the box. Switch it to stable-only under
+                        <span class="mono">AutoUpdater &rarr; Client Branch</span> in the client.
+                    </p>
+                </div>
+            </div>
+
+        <div class="pinned">
+            <button id="pinned-toggle" class="btn btn-bar" type="button" aria-expanded="false" aria-controls="pinned-body">
+                Need a specific version or don't want the loader?
+                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 5h2v2h2v2h2V7h2V5h2v2h-2v2H9v2H7V9H5V7H3z" fill="currentColor"/></svg>
+            </button>
+
+            <div id="pinned-body" class="pinned-body" inert>
+            <div class="pinned-inner">
+            <div class="pinned-grid">
+                <article class="win">
+                    <header class="win-head"><h3>Stable</h3></header>
+                    <div id="stable-list" class="version-list">
+                        <div class="version skeleton"></div>
+                        <div class="version skeleton"></div>
+                        <div class="version skeleton"></div>
+                    </div>
+                </article>
+                <article class="win win-plain">
+                    <header class="win-head"><h3>Dev</h3></header>
+                    <div id="dev-list" class="version-list">
+                        <div class="version skeleton"></div>
+                        <div class="version skeleton"></div>
+                        <div class="version skeleton"></div>
+                    </div>
+                </article>
+            </div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="install" class="section">
+        <header class="section-head reveal">
+            <h2>Installation</h2>
+            <p>
+                Lambda is a Fabric mod for Minecraft <span class="dynamic-mc-ver mono">...</span>.
+                Every jar listed below goes into the same mods folder.
+            </p>
+        </header>
+
+        <div class="panel reveal">
+            <header class="panel-head">
+                <h3>Step by step</h3>
+                <span class="win-note">Java <span class="dynamic-java-ver">21</span> &middot; MC <span class="dynamic-mc-ver">...</span></span>
+            </header>
+            <ol class="steps">
+                <li>
+                    <h4>Install Minecraft <span class="dynamic-mc-ver">...</span></h4>
+                    <p>Ensure you're running Minecraft version <span class="dynamic-mc-ver">...</span> for the latest version of lambda. Older versions are not supported and/or could not have a version of Lambda built for them.</p>
+                </li>
+                <li>
+                    <h4>Install Fabric Loader</h4>
+                    <p>Lambda is a Fabric mod so make sure you've installed the fabric loader.</p>
+                    <div class="deps">
+                        <a class="dep" href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">
+                    <span class="dep-name">Fabric Loader</span>
+                    <span class="dep-ver" data-dep="fabricLoader">0.18.3+</span>
+                    <span class="dep-from">fabricmc.net</span>
+                </a>
+                    </div>
+                </li>
+                <li>
+                    <h4>Required mods</h4>
+                    <p>Lambda will not start without these. Match the Minecraft version exactly.</p>
+                    <div class="deps">
+                        <a class="dep" href="https://modrinth.com/mod/fabric-api/versions" data-modrinth="fabric-api" target="_blank" rel="noopener">
+                    <span class="dep-name">Fabric API</span>
+                    <span class="dep-ver" data-dep="fabricApi">0.139.5+</span>
+                    <span class="dep-from">Modrinth</span>
+                </a>
+                        <a class="dep" href="https://modrinth.com/mod/fabric-language-kotlin/versions" data-modrinth="fabric-language-kotlin" target="_blank" rel="noopener">
+                    <span class="dep-name">Fabric Language Kotlin</span>
+                    <span class="dep-ver" data-dep="fabricKotlin">1.13.8+</span>
+                    <span class="dep-text">Lambda is written in Kotlin, so this mod is needed to bridge a small gap to Minecraft's Java codebase.</span>
+                    <span class="dep-from">Modrinth</span>
+                </a>
+                        <a id="baritone-dl" class="dep" href="https://github.com/cabaletta/baritone/releases" target="_blank" rel="noopener">
+                    <span class="dep-name">Baritone</span>
+                    <span class="dep-ver">...</span>
+                    <span class="dep-text">Baritone is currently used for our pathfinding in modules like HighwayTools and ElytraFly</span>
+                    <span class="dep-from" id="baritone-dl-label">GitHub</span>
+                </a>
+                    </div>
+                </li>
+                <li>
+                    <h4>Recommended</h4>
+                    <p>Not required to launch, but some modules might not function without them.</p>
+                    <div class="deps">
+                        <a class="dep" href="https://modrinth.com/mod/litematica/versions" data-modrinth="litematica" target="_blank" rel="noopener">
+                    <span class="dep-name">Litematica <small>+ MaLiLib</small></span>
+                    <span class="dep-text">The Printer module completely depends on Litematica.</span>
+                    <span class="dep-from">Modrinth</span>
+                </a>
+                    </div>
+                </li>
+                <li>
+                    <h4>Get Lambda</h4>
+                </li>
+                <li>
+                    <h4>Drop everything into mods</h4>
+                    <p>All mods (jars) must be placed inside <strong>.minecraft/mods</strong>:</p>
+<pre><code>.minecraft/mods/
+├── lambda-*.jar
+├── fabric-api-*.jar
+├── fabric-language-kotlin-*.jar
+├── baritone-api-fabric-*.jar
+└── litematica-*.jar   <span class="comment"># optional, for Printer</span></code></pre>
+                </li>
+                <li>
+                    <h4>Launch &amp; verify</h4>
+                    <p>Start the game and press <strong>Y</strong> to show the click GUI!</p>
+                </li>
+            </ol>
+
+            <aside class="trouble">
+                <h4>Game crashes on startup?</h4>
+                <ul>
+                    <li>Every jar must target Minecraft <span class="dynamic-mc-ver mono">...</span>. A dependency built for another version is the most common cause of failure.</li>
+                    <li>If you're still stuck, post in the support channel in our <a href="https://discord.gg/3y3ah5BtjB">discord</a> and hopefully someone can help fix the issue.</li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <section class="section community reveal">
+        <a href="https://discord.gg/3y3ah5BtjB" class="btn btn-discord">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.772-.6083 1.1588a18.2915 18.2915 0 00-7.6511 0 13.7825 13.7825 0 00-.6146-1.1588.077.077 0 00-.0785-.0371 19.7738 19.7738 0 00-4.8852 1.5151.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561 19.968 19.968 0 005.9937 3.0337.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057 13.2553 13.2553 0 01-1.879-.8914.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286 20.005 20.005 0 005.9947-3.0338.077.077 0 00.0322-.0543c.49-5.177-1.3234-9.0207-3.5429-13.6827a.063.063 0 00-.032-.0277zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.419-2.1568 2.419zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.419-2.1568 2.419z"/></svg>
+            Join the Lambda Discord
+        </a>
+    </section>
+</main>
+
+<footer class="foot">
+    <div class="foot-inner">
+        <p>
+            <img src="https://raw.githubusercontent.com/lambda-client/assets/refs/heads/main/lambda%20logo%20color.svg" alt="" width="20" height="20">
+            &copy; <span id="footer-year">2026</span> Lambda. Not affiliated with Mojang.
+        </p>
+        <nav aria-label="Elsewhere">
+            <a href="https://discord.gg/3y3ah5BtjB">Discord</a>
+            <a href="https://github.com/lambda-client">GitHub</a>
+            <a href="https://app.element.io/#/room/#lambda-client:matrix.org">Matrix</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="modules.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
